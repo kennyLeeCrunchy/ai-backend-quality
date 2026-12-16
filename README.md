@@ -10,9 +10,9 @@ AI Backend Quality is an Agent Skill for designing, implementing, debugging, and
 ## Coverage
 
 - Reverse proxies, load balancing, API gateways, deployment, and service discovery.
-- Database consistency, caching, sessions, retries, and reliable asynchronous messaging.
-- API state and permissions, uploads and artifacts, task recovery, and SSE streaming.
-- Model integration, Agent workflows, tool authorization, and retrieval access.
+- Database consistency, connection pool exhaustion, caching, sessions, retries, and reliable asynchronous messaging.
+- API state and permissions, uploads and artifacts, background task limits and queueing, task recovery, and SSE streaming.
+- Model integration and retry policy, Agent workflows, tool authorization, and retrieval access.
 - Observability and a verification matrix for failures, races, and recovery.
 
 [`SKILL.md`](SKILL.md) provides the workflow and points to the relevant reference chapters. [Service entry and traffic management](references/service-entry.md) has its own chapter. The [frontend–backend contracts](references/frontend-backend-contracts.md) and [verification matrix](references/verification-matrix.md) connect implementation decisions to observable behavior.
